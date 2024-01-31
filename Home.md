@@ -1,5 +1,10 @@
 # Welcome to the k1-series-0.9-stepper-replacement wiki!
 
+## INFO
+If you are on Stock gantry "belt skipping" can happen. I have no problems, but some say it could happen. Please report.
+
+Most Knowledge you will find here is from the D3VIL DESIGN Discord Community, so Kudos out to everyone! You can Join the Discord [Here](https://discord.gg/d3vil-design )
+
 ## Required parts
  - Steppermotors 17hm19-2004s1 or other. This one often comes without connectors.
  - Required connector for using original cables: 2.0mm JST-PH-6A Female Housing 6 pin
@@ -7,10 +12,6 @@
 
 ![Pullies](https://github.com/NeverUsedID/k1-series-0.9-stepper-replacement/assets/7545210/935c3515-7183-4ef7-997c-467ea160cc4b)
 
-## INFO
-If you are on Stock gantry "belt skipping" can happen. I have no problems, but some say it could happen. Please report.
-
-Most Knowledge you will find here is from the D3VIL DESIGN Discord Community, so Kudos out to everyone! You can Join the Discord [Here](https://discord.gg/d3vil-design )
  
 ## Howto solder the connector
 
