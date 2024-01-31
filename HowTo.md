@@ -16,7 +16,7 @@ If you are on Stock gantry "belt skipping" can happen. I have no problems, but s
 ![soldered_connector](https://github.com/NeverUsedID/k1-series-0.9-stepper-replacement/assets/7545210/2e593a51-5005-4548-a121-4e953b3d6651)
 
 Pin layout stock cable
-![pin_layout_02](https://github.com/NeverUsedID/k1-series-0.9-stepper-replacement/assets/7545210/73373b05-e750-4ab9-978e-8a7278351021)
+![grafik](https://github.com/NeverUsedID/k1-series-0.9-stepper-replacement/assets/7545210/458e170e-f023-45e2-bb16-db7b0ae61d42)
 
 
 ## Configuration changes
