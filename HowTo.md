@@ -5,6 +5,9 @@
  - Required connector for using original cables: 2.0mm JST-PH-6A Female Housing 6 pin
  - Pulley: 2GT 20 Teeth 5mm.
 
+![Pullies](https://github.com/NeverUsedID/k1-series-0.9-stepper-replacement/assets/7545210/935c3515-7183-4ef7-997c-467ea160cc4b)
+
+## INFO
 If you are on Stock gantry "belt skipping" can happen. I have no problems, but some say it could happen. Please report.
 
 
@@ -15,7 +18,6 @@ If you are on Stock gantry "belt skipping" can happen. I have no problems, but s
 Pin layout stock cable
 ![pin_layout_02](https://github.com/NeverUsedID/k1-series-0.9-stepper-replacement/assets/7545210/73373b05-e750-4ab9-978e-8a7278351021)
 
-![Pullies](https://github.com/NeverUsedID/k1-series-0.9-stepper-replacement/assets/7545210/935c3515-7183-4ef7-997c-467ea160cc4b)
 
 ## Configuration changes
 
