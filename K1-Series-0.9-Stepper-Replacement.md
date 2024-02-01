@@ -1,4 +1,4 @@
-## INFO
+## About
 If you are on Stock gantry "belt skipping" can happen. I have no problems, but some say it could happen. Please report.
 
 Most Knowledge you will find here is from the D3VIL DESIGN Discord Community, so Kudos out to everyone! You can Join the Discord [Here](https://discord.gg/d3vil-design )
