@@ -1,0 +1,31 @@
+# About
+
+--- WIP ---
+
+D3vil Design Discord link to project: https://discord.com/channels/1154500511777693819/1189023567271170068
+
+# Required Parts
+
+
+## Optional Parts
+
+###Aluiuminum Rods
+
+Germany: https://www.igus.de/product?artNr=AWMP-10
+Other: https://www.igus.com/product?artNr=AWM-10
+
+# STL Files
+
+## Helper Print to push bushings out
+
+[Helper](https://github.com/NeverUsedID/mods-for-creality-k1-series/blob/main/Polymer_x_bushing_Conversion/Releasetool_small.stl)
+
+![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/d153a0a8-49a6-4a44-9c4e-e0abbdf416cf)
+
+## Printable tube for jsm bushings
+
+[Stl File](https://github.com/NeverUsedID/mods-for-creality-k1-series/blob/main/Polymer_x_bushing_Conversion/Press_Fit_Igus_v10_BootyCall_jones.3mf)
+
+For precision you can try to play with these values in Orca:
+
+![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/cf7f6aa0-e24d-44e1-8a66-6616e48ae661)
