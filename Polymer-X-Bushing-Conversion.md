@@ -40,6 +40,7 @@ After you print the part the ID should measure 11.95, insert the bushing and the
 For precision you can try to play with these values in Orca:
 
 I get best results with this:
+
 ![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/902fd3ea-7b17-4578-bef0-3552b9dec4dd)
 
 other also had success with this:
