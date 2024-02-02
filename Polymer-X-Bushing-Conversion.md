@@ -24,7 +24,7 @@ Other: https://www.igus.com/product?artNr=AWM-10
 
 [Helper to push jsm bushings out](https://github.com/NeverUsedID/mods-for-creality-k1-series/blob/main/Polymer_x_bushing_Conversion/bearingRemover.step)
 
-![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/6c828ac9-e3c5-45df-986a-bcfc61a2799c)
+![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/49b1f3ab-67ed-4cc0-9c8f-6fb95c927967)
 
 
 
