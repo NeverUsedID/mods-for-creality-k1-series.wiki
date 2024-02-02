@@ -17,6 +17,7 @@ Most of this is just a collection of all the wisdom of the community members.
 4x jsm-1012-20 bushings from Igus. I strongly advise to buy 10. Its just a litte more expensive then 4 and you will love to have some spare if something goes wrong. And somthing will mostly go wrong if I count the reports on discord :).
 
 Germany: https://www.igus.de/product?artNr=JSM-1012-20
+
 Others: https://www.igus.com/product?artNr=JSM-1012-20
 
 
@@ -27,6 +28,7 @@ Others: https://www.igus.com/product?artNr=JSM-1012-20
 You can order them together with the JSM as a replacement for X Axis Rods. It's also possible to use Carbon Rods.
 
 Germany: https://www.igus.de/product?artNr=AWMP-10
+
 Others: https://www.igus.com/product?artNr=AWM-10
 
 # STL Files
