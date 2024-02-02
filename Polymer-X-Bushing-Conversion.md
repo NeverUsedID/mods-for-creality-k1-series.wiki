@@ -36,6 +36,7 @@ Other: https://www.igus.com/product?artNr=AWM-10
 After you print the part the ID should measure 11.95, insert the bushing and the OD should read 13.9 mm.  If they don't, scale based on your ID measurement accordingly and sand excess off the OD if needed.
 
 [Stl File](https://github.com/NeverUsedID/mods-for-creality-k1-series/blob/main/Polymer_x_bushing_Conversion/Press_Fit_Igus_v10_BootyCall_jones.3mf)
+
 [Source: Discord](https://discord.com/channels/1154500511777693819/1189023567271170068/1191801784683986984)
 
 For precision you can try to play with these values in Orca:
