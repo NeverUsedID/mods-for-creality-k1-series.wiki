@@ -4,6 +4,8 @@
 
 D3vil Design Discord link to project: https://discord.com/channels/1154500511777693819/1189023567271170068
 
+Most of this is just a collection of all the wisdom of the community members.
+
 # Required Parts
 
 
