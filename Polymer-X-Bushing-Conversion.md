@@ -12,7 +12,13 @@ Most of this is just a collection of all the wisdom of the community members.
 
 # Required Parts
 
-Aluminium rod - OD 14mm ID 12mm - 45mm lenght. You could also use a self printed rod (look further down). Self printed can get mor precise, but is far more difficult to get right.
+2x Aluminium rods - OD 14mm ID 12mm - 45mm lenght. You could also use a self printed rod (look further down). Self printed can get mor precise, but is far more difficult to get right.
+
+4x jsm-1012-20 bushings from Igus. I strongly advise to buy 10. Its just a litte more expensive then 4 and you will love to have some spare if something goes wrong. And somthing will mostly go wrong if I count the reports on discord :).
+
+Germany: https://www.igus.de/product?artNr=JSM-1012-20
+Others: https://www.igus.com/product?artNr=JSM-1012-20
+
 
 ## Optional Parts
 
@@ -21,7 +27,7 @@ Aluminium rod - OD 14mm ID 12mm - 45mm lenght. You could also use a self printed
 You can order them together with the JSM as a replacement for X Axis Rods. It's also possible to use Carbon Rods.
 
 Germany: https://www.igus.de/product?artNr=AWMP-10
-Other: https://www.igus.com/product?artNr=AWM-10
+Others: https://www.igus.com/product?artNr=AWM-10
 
 # STL Files
 
