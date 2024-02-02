@@ -18,9 +18,16 @@ Other: https://www.igus.com/product?artNr=AWM-10
 
 ## Helper Print to push bushings out
 
-[Helper](https://github.com/NeverUsedID/mods-for-creality-k1-series/blob/main/Polymer_x_bushing_Conversion/Releasetool_small.stl)
+[Helper to push original bushings out](https://github.com/NeverUsedID/mods-for-creality-k1-series/blob/main/Polymer_x_bushing_Conversion/Releasetool_small.stl)
 
 ![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/d153a0a8-49a6-4a44-9c4e-e0abbdf416cf)
+
+[Helper to push jsm bushings out](https://github.com/NeverUsedID/mods-for-creality-k1-series/blob/main/Polymer_x_bushing_Conversion/bearingRemover.step)
+
+![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/6c828ac9-e3c5-45df-986a-bcfc61a2799c)
+
+
+
 
 ## Printable tube for jsm bushings
 
