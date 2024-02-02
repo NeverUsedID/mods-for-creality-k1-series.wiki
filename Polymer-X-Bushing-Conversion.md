@@ -11,7 +11,7 @@ Most of this is just a collection of all the wisdom of the community members.
 
 ## Optional Parts
 
-###Aluuminum Rods
+###Aluminium Rods
 
 Germany: https://www.igus.de/product?artNr=AWMP-10
 Other: https://www.igus.com/product?artNr=AWM-10
