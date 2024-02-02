@@ -6,12 +6,19 @@ D3vil Design Discord link to project: https://discord.com/channels/1154500511777
 
 Most of this is just a collection of all the wisdom of the community members.
 
+
+# HowTo
+
+
 # Required Parts
 
+Aluminium rod - OD 14mm ID 12mm - 45mm lenght. You could also use a self printed rod (look further down). Self printed can get mor precise, but is far more difficult to get right.
 
 ## Optional Parts
 
 ###Aluminium Rods
+
+You can order them together with the JSM as a replacement for X Axis Rods. It's also possible to use Carbon Rods.
 
 Germany: https://www.igus.de/product?artNr=AWMP-10
 Other: https://www.igus.com/product?artNr=AWM-10
