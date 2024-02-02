@@ -35,4 +35,9 @@ Other: https://www.igus.com/product?artNr=AWM-10
 
 For precision you can try to play with these values in Orca:
 
+I get best results with this:
+![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/902fd3ea-7b17-4578-bef0-3552b9dec4dd)
+
+other also had success with this:
+
 ![grafik](https://github.com/NeverUsedID/mods-for-creality-k1-series/assets/7545210/cf7f6aa0-e24d-44e1-8a66-6616e48ae661)
