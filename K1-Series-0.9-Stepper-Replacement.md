@@ -1,5 +1,5 @@
 ## About
-If you are on Stock gantry "belt skipping" can happen. I have no problems, but some say it could happen. Please report.
+If you are on Stock gantry "belt skipping" can happen. Looks like i had it once with very high belt tension at 160hz. With lower i have no problems since weeks. Please report if you have.
 
 Most Knowledge you will find here is from the D3VIL DESIGN Discord Community, so Kudos out to everyone! You can Join the Discord [Here](https://discord.gg/d3vil-design )
 
