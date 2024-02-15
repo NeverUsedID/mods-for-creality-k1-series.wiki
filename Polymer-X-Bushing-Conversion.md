@@ -48,7 +48,7 @@ Others: https://www.igus.com/product?artNr=AWM-10
 
 ## Printable tube for jsm bushings
 
-After you print the part the ID should measure 11.95, insert the bushing and the OD should read 13.9 mm.  If they don't, scale based on your ID measurement accordingly and sand excess off the OD if needed.
+After you print the part with random seam, the ID should measure 11.95, insert the bushing and the OD should read 13.9 mm.  If they don't, scale based on your ID measurement accordingly and sand excess off the OD if needed.
 
 [Stl File](https://github.com/NeverUsedID/mods-for-creality-k1-series/blob/main/Polymer_x_bushing_Conversion/Press_Fit_Igus_v10_BootyCall_jones.3mf)
 
