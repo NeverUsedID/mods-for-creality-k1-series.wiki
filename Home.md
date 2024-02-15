@@ -2,4 +2,4 @@
 
 Most work you will find here are from the D3VIL DESIGN Discord Community, so Kudos out to everyone! You can Join the Discord [Here](https://discord.gg/d3vil-design )
 
-Check left menu -->
+Check right menu -->
