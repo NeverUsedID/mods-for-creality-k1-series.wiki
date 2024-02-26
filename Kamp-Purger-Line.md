@@ -1,6 +1,7 @@
 Move Purge to bottom left of plate
 
-`        {% if detect_object >= 0 %}                                                             # If there is no object, purge in the middle of bed
+` 
+       {% if detect_object >= 0 %}                                                             # If there is no object, purge in the middle of bed
 
             
             G92 E0                                                                              # Reset extruder
